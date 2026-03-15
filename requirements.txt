@@ -1,0 +1,22 @@
+# AAPA Requirements
+# Python 3.10+ required (developed on 3.13)
+
+# Core AI
+openai>=1.30.0
+
+# HTTP client
+httpx>=0.27.0
+
+# DNS
+dnspython>=2.6.0
+
+# CLI & UI
+click>=8.1.7
+rich>=13.7.0
+
+# Environment
+python-dotenv>=1.0.0
+
+# Optional: faster port scanning (recommended)
+# nmap must be installed: apt install nmap / brew install nmap
+# python-nmap>=0.7.1
